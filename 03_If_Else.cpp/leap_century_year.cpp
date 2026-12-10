@@ -2,9 +2,10 @@
 using namespace std;
 
 int main() {
-    int year ; 
     
-    cin >> year ; 
+    int year ;  
+
+    cin >> year ;
 
     if (year <= 0 )
     {
@@ -31,6 +32,6 @@ int main() {
         cout << "not a century year" << endl ; 
         cout << "not a leap year" << endl ; 
     }
-    
+
     return 0;
 }
